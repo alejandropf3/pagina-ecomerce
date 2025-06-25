@@ -1,0 +1,115 @@
+*{ /*Utilizamos el selector universal para aplicar paratros globales*/
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root{ /*Inicializamos las custom properties*/
+    --color_principal:rgb(42, 118, 165);
+    --color_secundario: rgb(0, 44, 139);
+    --color_letras_claro: white;
+    --color_letras_oscuro: rgb(0, 0, 0);
+    --tipo_de_fuente:Arial, Helvetica, sans-serif;
+    --color_boton: rgba(0, 0, 0, 0.6);
+}
+
+.encabezado{ /*Aplicamos los parametros y estilos del encabezado*/
+    background-image: linear-gradient(var(--color_principal), var(--color_secundario));
+    height: 94px;
+    width: 100%;
+    padding: 10px;
+    position: relative;
+}
+
+.encabezado_navegacion{ /*Aplicamos las dimenciones del conjunto de navegacion*/
+    display: inline-block;
+    position: absolute;
+    top: 35px;
+    left: 190px;
+}
+
+.encabezado_link{ /*aplicamos estilos a los links del encabezado*/
+    text-decoration: none;
+    font-size: 20px;
+    font-weight: bold;
+    font-family: var(--tipo_de_fuente) ;
+    color: var(--color_letras_claro);
+    margin: 5px 35px;
+}
+
+.encabezado_logo{ /*aplicamos las dimenciones del logo*/
+    height: 80px;
+    width: 80px;
+    border: 2px solid black;
+    border-radius: 50%;
+    background-image: url(imagenes/umacalaberia.jpg);
+    background-size: cover;
+    position: absolute;
+    left: 25px;
+    bottom: 6px;
+}
+
+.contenedor{ /*Creo un contenedor que almacenara el contenido del cuerpo*/
+    background-image: url(imagenes/imagen\ de\ fondo.jpg);
+    height: 508px;
+    background-size: cover;
+    padding: 1rem;
+}
+
+.contenedor-texto{ /*contenedor de texto*/
+    display: inline-block;
+    margin-top: 10px;
+    width: 45%;
+}
+
+.texto-titulo{ /*Aplico estilos a el texto*/
+    color: var(--color_letras_claro);
+    font-family: var(--tipo_de_fuente);
+    font-size: 60px;
+    font-weight: bold;
+}
+
+.texto-parrafo{
+    margin-top: 30px;
+    font-family: var(--tipo_de_fuente);
+    color: var(--color_letras_claro);
+    font-size: 20px;
+    font-weight: 600;
+}
+
+.boton{ /*Se crea un elemento boton*/
+    margin-top: 30px;
+    text-align: center;
+    background-color: var(--color_boton);
+    border: 2px solid var(--color_boton);
+    border-radius: 20px;
+    padding: 20px;
+    width: 120px;
+}
+
+.boton-link{
+    color: var(--color_letras_claro);
+    font-family: var(--tipo_de_fuente);
+    text-decoration: none;
+    font-weight: 600;
+}
+
+.boton:hover{
+    opacity: 0.8;
+    transition: 0.5s;
+}
+
+.imagen_promocional{ /*Se crea contenedor de imagenes*/
+    float: right;
+    width: 50%;
+    height: 100%;
+    background-size: cover;
+}
+
+.imagen-mostrar{ /*se alica tamaño a las imagenes*/
+    margin-top: 40px;
+    display: inline-block;
+    height: 400px;
+    width: 290px;
+    border-radius: 15px;
+}
